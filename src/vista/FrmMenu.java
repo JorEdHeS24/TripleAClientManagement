@@ -4,6 +4,10 @@
  */
 package vista;
 import vista.FrmClientes;
+import data.dataClass;
+import java.awt.Component;
+import java.util.List;
+import vista.FrmClientes;
 /**
  *
  * @author JEHS-PCX
@@ -114,11 +118,37 @@ public class FrmMenu extends javax.swing.JFrame {
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
-
+    
+        
+//    private void SetUpComponents(){
+//        // Iniciar componentes de venta clientes
+//        dataClass listaMuns = new dataClass();
+//        
+//        FrmClientes componentesMuns = new FrmClientes();
+////        componentesMuns.getComboMunicipios().removeAllItems();
+////        System.out.println(componentesMuns.getComboMunicipios());
+//          componentesMuns.getComboMunicipios().addItem("item 5");
+//          
+//
+//        List<String> lista = listaMuns.municipiosList();
+//        
+//        int count = lista.size();
+//        System.out.println(count);
+//        
+//        
+//        for (int i = 0; i < count; i++) {            
+//            componentesMuns.getComboMunicipios().addItem(lista.get(i));
+////            System.out.println(items);
+//        }
+//    }
+    
+    
     private void menuClienteMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_menuClienteMouseClicked
 
         FrmClientes ventanacli = new FrmClientes();
         ventanacli.setVisible(true);
+        
+
     }//GEN-LAST:event_menuClienteMouseClicked
 
     private void menuTarifasMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_menuTarifasMouseClicked
@@ -175,7 +205,7 @@ public class FrmMenu extends javax.swing.JFrame {
         } catch (ReflectiveOperationException | javax.swing.UnsupportedLookAndFeelException ex) {
             logger.log(java.util.logging.Level.SEVERE, null, ex);
         }
-        //</editor-fold>
+        //</editor-fold>;
 
         /* Create and display the form */
         java.awt.EventQueue.invokeLater(() -> new FrmMenu().setVisible(true));

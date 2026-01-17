@@ -6,3 +6,25 @@
 41235345::4123453::Juan::juan::ndbd::yoyo::null::3
 41235345::4123453::Juan::juan::ndbd::yoyo::null::3
 242314::23423142::errwer::qwerwe::ndbd::yoyo::null::3
+4234213413::235213523523::fdfgfegregwergw::gewrggwerggwe::ndbd::yoyo::null::null
+43546456::345345435::gfasefafae::asefesfasef::ndbd::yoyo::null::null
+456575677::6458787685678::fgdhfghdghf::fghgfhnfgdhgh::ndbd::yoyo::null::null
+4234124::34213435::erawerwer::fwefwefwe::Barranquilla::yoyo::Masculino::3
+412342::123452352::josua::martinez::Barranquilla::yoyo::Masculino::null
+534252345::523452345::ggfhd::grgt::Barranquilla::yoyo::null::null
+3453456::54354::thersh::hrh::Soledad::yoyo::null::null
+3453456::54354::thersh::hrh::Soledad::yoyo::null::null
+ 
+42342::2342134::ferfaewf::awefawef::Luruaco::yoyo::null::null
+53453::4534534::FSRGER::EWRGER::Campo de la Cruz::yoyo::null::null
+3452345::42352345::RTER::RTWER::Sabanalarga::yoyo::null::null
+32423::423324234::fwefeawfe::aefawefe::Juan de Acosta::yoyo::null::null
+::::::::-::yoyo::null::df
+::::::::-::yoyo::null::df
+::::::::-::yoyo::null::df
+::::::::-::yoyo::null::df
+::::::::-::yoyo::null::null
+42341::41231423::rgegtsggrg::aergargrg::Galapa::yoyo::javax.swing.JRadioButton[,309,89,78x18,alignmentX=0.0,alignmentY=0.5,border=javax.swing.plaf.synth.SynthBorder@13710ee9,flags=352,maximumSize=,minimumSize=,preferredSize=,defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=javax.swing.plaf.InsetsUIResource[top=0,left=0,bottom=0,right=0],paintBorder=false,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Femenino]::javax.swing.JComboBox[,309,186,82x26,layout=javax.swing.plaf.basic.BasicComboBoxUI$Handler,alignmentX=0.0,alignmentY=0.0,border=javax.swing.plaf.synth.SynthBorder@caa01fd,flags=320,maximumSize=,minimumSize=,preferredSize=,isEditable=false,lightWeightPopupEnabled=true,maximumRowCount=8,selectedItemReminder=Estrato 4]
+1111111111::2222222222::dddddddddd::ffffffffffffffff::Candelaria::yoyo::Masculino::Estrato 4
+333333333333::3444444444444::dddddddd::bbbbbbbbbb::Tubará::yoyo::Femenino::Estrato 5
+333333::444444::wwwwww::bbbbbbbb::Barranquilla::yoyo::null::Estrato 3
